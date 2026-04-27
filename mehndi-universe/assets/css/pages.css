@@ -1,0 +1,91 @@
+/* 
+ * Standard Pages CSS (About, Contact, FAQ, Terms)
+ * Theme: Mehndi Universe
+ */
+
+.page-header {
+	background-color: var(--mu-bg);
+	padding: var(--mu-spacing-xl) 0 var(--mu-spacing-md);
+	border-bottom: 1px solid var(--mu-border);
+	text-align: center;
+	margin-bottom: var(--mu-spacing-xl);
+}
+
+.page-title {
+	font-size: 3rem;
+	color: var(--mu-primary);
+	margin: 0;
+}
+
+.page-content-container {
+	max-width: 800px;
+	margin: 0 auto;
+	padding-bottom: var(--mu-spacing-xl);
+}
+
+.entry-content {
+	font-size: 1.05rem;
+	line-height: 1.8;
+	color: var(--mu-text-main);
+}
+
+.entry-content h2 {
+	margin-top: 2.5rem;
+	margin-bottom: 1rem;
+	color: var(--mu-primary);
+}
+
+.entry-content h3 {
+	margin-top: 2rem;
+	margin-bottom: 1rem;
+}
+
+.entry-content p {
+	margin-bottom: 1.5rem;
+}
+
+.entry-content ul, .entry-content ol {
+	margin-bottom: 1.5rem;
+	padding-left: 1.5rem;
+}
+
+.entry-content li {
+	margin-bottom: 0.5rem;
+}
+
+/* Specific styling for forms (like Contact form 7 or WPForms) inside entry-content */
+.entry-content input[type="text"],
+.entry-content input[type="email"],
+.entry-content textarea {
+	width: 100%;
+	padding: 1rem;
+	border: 1px solid var(--mu-border);
+	border-radius: 4px;
+	margin-bottom: 1rem;
+	font-family: var(--mu-font-family);
+	background: #fff;
+}
+
+.entry-content input[type="text"]:focus,
+.entry-content input[type="email"]:focus,
+.entry-content textarea:focus {
+	outline: none;
+	border-color: var(--mu-primary);
+}
+
+.entry-content input[type="submit"],
+.entry-content button[type="submit"] {
+	background-color: var(--mu-primary);
+	color: #fff;
+	padding: 1rem 2rem;
+	border: none;
+	border-radius: 4px;
+	cursor: pointer;
+	font-weight: 600;
+	transition: background 0.3s;
+}
+
+.entry-content input[type="submit"]:hover,
+.entry-content button[type="submit"]:hover {
+	background-color: var(--mu-primary-hover);
+}

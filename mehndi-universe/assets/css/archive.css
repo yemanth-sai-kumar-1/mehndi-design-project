@@ -1,0 +1,107 @@
+/* 
+ * Archive Page Styles
+ * Theme: Mehndi Universe
+ */
+
+.archive-header {
+	background-color: var(--mu-bg);
+	color: var(--mu-text-main);
+	padding: var(--mu-spacing-lg) 0 var(--mu-spacing-sm);
+	border-bottom: 1px solid var(--mu-border);
+}
+
+.archive-title {
+	font-size: 2.5rem;
+	margin-bottom: 0.5rem;
+	color: var(--mu-primary);
+	font-weight: 700;
+	font-family: var(--mu-font-heading);
+}
+
+.archive-description {
+	max-width: 800px;
+	margin: 0 auto;
+	font-size: 1rem;
+	color: var(--mu-text-light);
+}
+
+.archive-search {
+	padding: var(--mu-spacing-md) 0;
+	border-bottom: 1px solid var(--mu-border);
+	background: #fff;
+}
+.archive-search-wrap {
+	display: flex;
+	border: 1px solid var(--mu-border);
+	border-radius: 4px;
+	overflow: hidden;
+	background: #fff;
+	max-width: 600px;
+	margin: 0 auto;
+}
+.archive-search-wrap .search-input {
+	flex: 1;
+	padding: 0.8rem 1rem;
+	border: none;
+	font-size: 0.9rem;
+	color: var(--mu-text-main);
+}
+.archive-search-wrap .search-input:focus { outline: none; }
+.archive-search-wrap .search-icon {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 0 1rem;
+	color: var(--mu-primary);
+	font-size: 1.2rem;
+}
+
+.archive-grid-container {
+	padding: var(--mu-spacing-md) 0 var(--mu-spacing-xl);
+}
+
+/* We reuse .design-grid and .design-card from home.css. 
+   Just ensure it's loaded, or fallback here if needed. */
+.design-grid {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr); /* STRICT 2 COLUMN MOBILE */
+	gap: 0.8rem;
+}
+@media (min-width: 768px) {
+	.design-grid { grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+}
+@media (min-width: 992px) {
+	.design-grid { grid-template-columns: repeat(4, 1fr); }
+}
+
+.pagination {
+	margin-top: var(--mu-spacing-lg);
+	text-align: center;
+}
+.page-numbers {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 35px;
+	height: 35px;
+	padding: 0 0.5rem;
+	margin: 0 0.2rem;
+	border: 1px solid var(--mu-border);
+	border-radius: 4px;
+	color: var(--mu-text-main);
+	background: #fff;
+	font-weight: 500;
+	font-size: 0.85rem;
+	transition: var(--mu-transition);
+}
+.page-numbers.current,
+.page-numbers:hover {
+	background: var(--mu-primary);
+	color: #fff;
+	border-color: var(--mu-primary);
+}
+
+.no-results {
+	padding: var(--mu-spacing-xl) 0;
+	color: var(--mu-text-light);
+}
